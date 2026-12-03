@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen Final - Programación Web</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Examen Final</h1>
+        <p>Selecciona el ejercicio que deseas realizar:</p>
+
+       <div class="botones">
+            <a class="boton boton-verde" href="{{ url_for('ejercicio1') }}">
+                Ejercicio 1
+            </a>
+
+            <a class="boton boton-morado" href="{{ url_for('ejercicio2') }}">
+                Ejercicio 2
+            </a>
+        </div>
+    </main>
+</body>
+</html>
